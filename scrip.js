@@ -106,25 +106,102 @@
 // }
 // const newString=transFormed(makeUpper,"welcame to intango2")
 // console.log(newString)
- const arr =[
-    { firstName:"kizito", age : 17 , issmart:true},
-    { firstName:"prince" , age : 16 , issmart:0},
-    { firstName:"bwiza" , age : 14 , issmart:true},
- ]
- const arr1= arr.forEach(function(x,z,arr ){
-    console.log(x);
-    console.log(z);
-    console.log(arr);
- })
- const newarr=arr.map(function(x,z,arr ){
-    return 1;
- })
- console.log (newarr)
-const arr4=[1,2,3,4];
-console.log(arr4 )
-const arr5=[]
-for (let i of arr4){
-    arr5.push(i*2)
-}
-console.log(arr5);
+//  let arr =[
+//     { firstName:"kizito", age : 17 , issmart:true},
+//     { firstName:"prince" , age : 16 , issmart:0},
+//     { firstName:"bwiza" , age : 14 , issmart:true},
+//  ]
+//  const arr1= arr.forEach(function(x,z,arr ){
+//     console.log(x);
+//     console.log(z);
+//     console.log(arr);
+//  })
+//  const newarr=arr.map(function(){
+//     return arr[0].age=10; 
+//  })
+//  const arr4=[1,2,3,4];
+//  const fil=arr4.filter(function(n){
+//     return arr= [1,2,3];
+//  })
+//  console.log(fil)
+//  console.log (newarr)
 
+// const arr5=[]
+// for (let i of arr4){
+//     arr5.push(i*2)
+// }/ money.forEach(function (_,i) {
+//     // console .log(params)
+//     // console.log(i)
+// })
+
+// console.log(arr5);
+// const money = [1000,3000,-200,-100,-500];
+// const deposits= money.filter(function (items) {
+//     if (items>0) return items
+//     console.log(items)
+// })
+// console.log(deposits);
+// const newAmount = deposits.map(function (value){
+//     return value*1.2;
+// })
+// console.log(newAmount);
+
+// console.log(leastMark);
+// const improveMarks=leastMark.map(function(value , i , arr){
+//     console.log(arr+"improve") 
+//     console.log(`"${value}improve`)
+// })
+// const marks=[20,30,40,60,80,90];
+// console.log(marks)
+// const greateMark = marks.find(function(value){
+//     if(value>50) return value;
+// })
+// console.log(greateMark);
+// const leastMark = marks.filter(function(value){
+//     if(value<50) return value;
+// })
+// solting when we return a value creater then 0 it will sort in asseding order, if you return a vlue less than 0 allay will be soltede in descending order
+
+// // letters.sort(function(a,b){
+// //     if( a>b ) return 1;
+// //     else return -1;
+// // });
+//  // easy form
+//  letters.sort((a,b)=>b-a) 
+
+// console.log(letters);
+// const letters=[9,2,7,6];
+// console.log(letters);
+// "..." means spread operator
+// const letters1 =[...letters]
+// console.log(letters1);
+// console.log(letters.slice(0,letters.length));
+// letters1.splice(1,2 ,30)
+// console.log(letters1);
+// const no9=letters1.findIndex(function(a){
+//     if(a>=9) return a
+// })
+// console.log(no9);
+// console.log(letters1.includes(1))
+// console.log
+// (letters1.unique());
+// const string="kizito";
+// console.log(string.toUpperCase());
+// console.log(string.toLowerCase());
+// console.log(string.replaceAll("i","a"));
+// console.log(string.indexOf("i"));
+// console.log(string.slice(0,2));
+// console.log(string.split());
+// console.log(["1","2","3","4"].join())
+// try{
+//  rszextcyvubi;
+// }catch (e){
+//  console.log(e)
+// }finally{
+//     console.log("it alwayz runs ")
+// }
+console.log(window);
+window.alert("welcame");
+console.log(window.confirm("welcame"));
+
+// remember to check use of uniqueness 
