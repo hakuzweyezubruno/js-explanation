@@ -1,3 +1,1017 @@
+javascript fundamentals 
+
+//  Theoretical Activity 1.1.1: Description
+// of JavaScript overview
+// JavaScript is a dynamic programming language that's used for web development, in web
+// applications, for game development, and lots more.
+// A JavaScript variable is simply the name of a storage location, each variable needs a
+// data type to describe the kind of data to be stored in a variable. These data types may
+// be categorised as Primitive data type and Non-primitive data type. While performing
+// operations on operands (values and variables) we need a special symbol called an
+// operator.
+// What is a Runtime Environment?
+// Runtime: Runtime describes software/instructions that are executed while your program
+// is running, especially those instructions that you did not write explicitly, but are necessary
+// for the proper execution of your code. Low-level languages like C have very small (if any)
+// runtime.
+// A runtime environment is the place where a program (like JavaScript code) is
+// executed.
+// It provides:
+// Node.js is a runtime environment that allows JavaScript to run outside the browser
+// (on a server or your computer).
+// Steps to Install Node.js
+// 1. Download Node.js
+// I. Go to the official site: https://nodejs.org
+// II. You’ll see two versions:
+// A. LTS (Long-Term Support): Stable version (recommended for beginners).
+// B. Current: Latest features (sometimes less stable).
+// Choose LTS.
+// 2. Install Node.js
+// I. Run the installer you downloaded.
+// II. Follow the setup wizard → click Next → agree to terms → keep default settings
+// → Install.
+// III. It will also install npm (Node Package Manager), which lets you install libraries.
+// 3. Verify Installation
+// Open your terminal/command prompt and run: node -v
+// This shows the Node.js version installed.
+// npm -v
+// This shows the npm version installed.
+// JavaScript Can Change HTML Content
+// One of many JavaScript HTML methods is getElementById().
+// The example below "finds" an HTML element (with id="demo"), and changes the
+// element content (innerHTML) to "Hello JavaScript":
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h2>What Can JavaScript Do?</h2>
+// <p id="demo">JavaScript can change HTML content.</p>
+// <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello
+// JavaScript!"'>Click Me!</button>
+// </body>
+// </html>
+// Note: JavaScript accepts both double and single quotes:
+// JavaScript Where To
+// The <script> Tag
+// In HTML, JavaScript code is inserted between <script> and </script> tags.
+// Note: Old JavaScript examples may use a type attribute: <script
+// type="text/javascript">. The type attribute is not required. JavaScript is
+// the default scripting language in HTML.
+// JavaScript Functions and Events
+// A JavaScript function is a block of JavaScript code that can be executed when
+// "called" for.
+// For example, a function can be called when an event occurs, like when the user
+// clicks a button.
+// You will learn much more about functions and events in later chapters.
+// JavaScript in <head> or <body>
+// You can place any number of scripts in an HTML document.
+// Scripts can be placed in the <body>, or in the <head> section of an HTML page,
+// or in both.
+// JavaScript in <head>
+// In this example, a JavaScript function is placed in the <head> section of an
+// HTML page.
+// The function is invoked (called) when a button is clicked:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <head>
+// <script>
+// function myFunction() {
+// document.getElementById("demo").innerHTML = "Paragraph changed.";
+// }
+// </script>
+// </head>
+// <body>
+// <h2>Demo JavaScript in Head</h2>
+// <p id="demo">A Paragraph</p>
+// <button type="button" onclick="myFunction()">Try it</button>
+// </body>
+// </html>
+// JavaScript in <body>
+// In this example, a JavaScript function is placed in the <body> section of an
+// HTML page.
+// The function is invoked (called) when a button is clicked:
+// Example
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h2>Demo JavaScript in Body</h2>
+// <p id="demo">A Paragraph</p>
+// <button type="button" onclick="myFunction()">Try it</button>
+// <script>
+// function myFunction() {
+// document.getElementById("demo").innerHTML = "Paragraph changed.";
+// }
+// </script>
+// </body>
+// </html>
+// Note: Placing scripts at the bottom of the <body> element improves
+// the display speed, because script interpretation slows down the
+// display.
+// External JavaScript
+// Scripts can also be placed in external files:
+// External file: myScript.js
+// function myFunction() {
+// document.getElementById("demo").innerHTML = "Paragraph changed.";
+// }
+// External scripts are practical when the same code is used in many different web
+// pages.
+// JavaScript files have the file extension .js.
+// To use an external script, put the name of the script file in the src (source) attribute
+// of a <script> tag:
+// Example : <script src="myScript.js"></script>
+// You can place an external script reference in <head> or <body> as you like. 
+// The script will behave as if it was located exactly where the <script> tag is located.
+// Note: External scripts cannot contain <script> tags.
+// External JavaScript Advantages
+// Placing scripts in external files has some advantages:
+// ● It separates HTML and code
+// ● It makes HTML and JavaScript easier to read and maintain
+// ● Cached JavaScript files can speed up page loads
+// To add several script files to one page - use several script tags:
+// Example:
+// <script src="myScript1.js"></script>
+// <script src="myScript2.js"></script>
+// JavaScript Output
+// JavaScript Display Possibilities
+// JavaScript can "display" data in different ways:
+// ● Writing into an HTML element, using innerHTML or innerText.
+// ● Writing into the HTML output using document.write().
+// ● Writing into an alert box, using window.alert().
+// ● Writing into the browser console, using console.log().
+// Using innerHTML
+// To access an HTML element, you can use the document.getElementById(id)
+// method.
+// Use the id attribute to identify the HTML element.
+// Then use the innerHTML property to change the HTML content of the HTML
+// element:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My First Paragraph</p>
+// <p id="demo"></p>
+// <script>
+// document.getElementById("demo").innerHTML = "<h2>Hello World</h2>";
+// </script>
+// </body>
+// </html>
+// Note: Changing the innerHTML property of an HTML element is the
+// most common way to display data in HTML
+// Using innerText
+// To access an HTML element, use the document.getElementById(id) method.
+// Then use the innerText property to change the inner text of the HTML
+// element:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My First Paragraph</p>
+// <p id="demo"></p>
+// <script>
+// document.getElementById("demo").innerText = "Hello World";
+// </script>
+// </body>
+// </html>
+// Note: Use innerHTML when you want to change an HTML element.
+// Use innerText when you only want to change the plain text.
+// Using document.write()
+// For testing purposes, it is convenient to use document.write():
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My first paragraph.</p>
+// <script>
+// document.write(5 + 6);
+// </script>
+// </body>
+// </html>
+// Note: Using document.write() after an HTML document is loaded,
+// will delete all existing HTML:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My first paragraph.</p>
+// <button type="button" onclick="document.write(5 + 6)">Try it</button>
+// </body>
+// </html>
+// Note: The document.write() method should only be used for testing.
+// Using window.alert()
+// You can use an alert box to display data:
+// Example
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My first paragraph.</p>
+// <script>
+// window.alert(5 + 6);
+// </script>
+// </body>
+// </html>
+// You can skip the window keyword.
+// In JavaScript, the window object is the global scope object. This means that
+// variables, properties, and methods by default belong to the window object. This
+// also means that specifying the window keyword is optional:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>My First Web Page</h1>
+// <p>My first paragraph.</p>
+// <script>
+// alert(5 + 6);
+// </script>
+// </body>
+// </html>
+// Using console.log()
+// For debugging purposes, you can call the console.log() method in the browser to
+// display data.
+// Note: You will learn more about debugging in a later chapter.
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <script>
+// console.log(5 + 6);
+// </script>
+// </body>
+// </html>
+// JavaScript Print
+// JavaScript does not have any print object or print methods.
+// You cannot access output devices from JavaScript.
+// The only exception is that you can call the window.print() method in the browser
+// to print the content of the current window.
+// Example:
+// !DOCTYPE html>
+// <html>
+// <body>
+// <button onclick="window.print()">Print this page</button>
+// </body>
+// </html>
+// JavaScript Syntax
+// Syntax Rules
+// Syntax are the rules how programs must be constructed:
+// // How to Declare variables:
+// let x = 5;
+// let y = 6;
+// // How to Compute values:
+// let z = x + y;
+// // I am a Comment. I do Nothing
+// JavaScript Values
+// The JavaScript syntax defines two types of values:
+// ● Literals (Fixed values)
+// ● Variables (Variable values)
+// JavaScript Literals
+// The most important syntax rules for literals (fixed values) are:
+// Numbers are written with or without decimals:
+// Strings are text, written within double or single quotes:
+// JavaScript Keywords
+// JavaScript keywords are used to define actions to be performed.
+// The let and const keywords create variables:
+// Example:
+// let x = 5;
+// const fname = "John";
+// Note JavaScript keywords are case-sensitive. JavaScript does
+// not interpret LET or Let as the keyword let.
+// JavaScript Variables
+// Variables are containers for storing data values.
+// Variables must be identified with unique names.
+// Example:
+// // Define x as a variable
+// let x;
+// // Assign the value 6 to x
+// x = 6;
+// JavaScript Identifiers
+// An identifier is the name you give to a variable.
+// Rules for identifiers:
+// ● Must start with a letter, _, or $
+// ● Can contain digits after the first character
+// ● Cannot be a reserved keyword (let, const, if, etc.)
+// ● Are case-sensitive
+// JavaScript Operators
+// JavaScript assignment operators (=) assign values to variables:
+// Example:
+// let x = 5;
+// let y = 6;
+// let sum = x + y;
+// JavaScript uses arithmetic operators ( + - * / ) to compute values:
+// JavaScript Expressions
+// An expression is a combination of values, variables, and operators, which
+// computes to a value.
+// Examples:
+// (5 + 6) * 10 evaluates to 110:
+// JavaScript is Case Sensitive
+// JavaScript identifiers are case sensitive.
+// The variables lastName and lastname, are different variables:
+// Example:
+// let lastName = "Doe";
+// let lastname = "Peterson";
+// JavaScript and Camel Case
+// Historically, programmers have used different ways of joining multiple words
+// into one variable name:
+// Hyphens:
+// first-name, last-name, master-card, inter-city.
+// Note: Hyphens are not allowed in JavaScript. They are reserved for
+// subtractions
+// Underscore:
+// first_name, last_name, master_card, inter_city.
+// Upper Camel Case (Pascal Case):
+// FirstName, LastName, MasterCard, InterCity.
+// Lower Camel Case:
+// firstName, lastName, masterCard, interCity.
+// JavaScript Variables
+// Variables = Data Containers
+// JavaScript variables are containers for data.
+// JavaScript variables can be declared in 4 ways:
+// Modern JavaScript Using
+// I. Using let
+// II. Using const
+// Older JavaScript
+// I. Using var (Not Recommended)
+// II. Automatically (Not Recommended)
+// Example using let
+// let x = 5;
+// let y = 6;
+// let z = x + y;
+// Example using const
+// const x = 5;
+// const y = 6;
+// const z = x + y;
+// From the examples you can guess:
+// ● x contains (or stores) the value 5
+// ● y contains (or stores) the value 6
+// ● z contains (or stores) the value 11
+// Note: Variables are labels for data values. Variables are containers
+// for storing data.
+// JavaScript Identifiers
+// Variables are identified with unique names called identifiers.
+// Names can be short like x, y, z.
+// Names can be descriptive age, sum, carName.
+// The rules for constructing names (identifiers) are:
+// ● Names can contain letters, digits, underscores, and dollar signs.
+// ● Names must begin with a letter, a $ sign or an underscore (_).
+// ● Names are case sensitive (X is different from x).
+// ● Reserved words (JavaScript keywords) cannot be used as names.
+// Note: Numbers are not allowed as the first character in names. This
+// way JavaScript can easily distinguish identifiers from numbers.
+// JavaScript Underscore (_)
+// JavaScript treats underscore as a letter.
+// Identifiers containing _ are valid variable names:
+// Example:
+// let _lastName = "Johnson";
+// let _x = 2;
+// let _100 = 5;
+// A convention among professional programmers is to start a name with
+// underscore for "private" variables.
+// JavaScript Dollar Sign $
+// JavaScript also treats a dollar sign as a letter.
+// Identifiers containing $ are valid variable names:
+// Example:
+// let $ = "Hello World";
+// let $$$ = 2;
+// let $myMoney = 5;
+// Using the $ is not very common in JavaScript, but professional programmers
+// often use it as an alias for the main function in JavaScript libraries.
+// Declaring JavaScript Variables
+// Creating a variable in JavaScript is called declaring a variable.
+// You declare a JavaScript variable with the let keyword or the const keyword.
+// Declaring a Variable Using let
+// let carName;
+// After the declaration, the variable has no value (technically it is undefined).
+// To assign a value to the variable, use the equal sign:
+// carName = "Volvo";
+// Most often you will assign a value to the variable when you declare it:
+// Example: Create a variable called carName and assign the value "Volvo" to it:
+// let carName = "Volvo";
+// Declaring a Variable Using const
+// Always use const if the value should not be changed
+// const carName = "Volvo";
+// A Mixed Example
+// const price1 = 5;
+// const price2 = 6;
+// let total = price1 + price2;
+// The two variables price1 and price2 are declared with the const keyword.
+// The values of price1 and price2 cannot be changed.
+// The variable total is declared with the let keyword.
+// The value of total can be changed.
+// Declaring a Variable Automatically
+// Undeclared variables are automatically declared when first used:
+// Example (Not Recommended)
+// x = 5;
+// y = 6;
+// z = x + y;
+// Note: It's a good programming practice to declare all variables at
+// the beginning of a script.
+// Declaring a Variable Using var
+// The var keyword was used in all JavaScript code before 2015.
+// The let and const keywords were new to JavaScript in 2015.
+// Using var (Not Recommended)
+// var x = 5;
+// var y = 6;
+// var z = x + y;
+// When to Use var, let, or const?
+// 1. Always declare variables
+// 2. Always use const if the value should not be changed
+// 3. Always use const if the type should not be changed (Arrays and Objects)
+// 4. Only use let if you cannot use const
+// 5. Never use var if you can use let or const.
+// JavaScript Data Types
+// JavaScript variables can hold 8 datatypes, but for now, just think of numbers
+// and strings.
+// Strings are text written inside quotes.
+// Numbers are written without quotes.
+// If you put a number in quotes, it will be treated as a text string.
+// Example:
+// const pi = 3.14;
+// let person = "John Doe";
+// let answer = 'Yes I am!';
+// One Statement, Many Variables
+// You can declare many variables in one statement.
+// Start the statement with let or const and separate the variables by comma:
+// Example:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>JavaScript Variables</h1>
+// <p>You can declare many variables in one statement.</p>
+// <p id="demo"></p>
+// <script>
+// let person = "John Doe", carName = "Volvo", price = 200;
+// document.getElementById("demo").innerHTML = carName;
+// </script>
+// </body>
+// </html>
+// A declaration can span multiple lines:
+// Example: let person = "John Doe",
+// carName = "Volvo",
+// price = 200;
+// The Assignment Operator
+// In JavaScript, the equal sign (=) is an assignment operator, not an equal to
+// operator.
+// This is different from algebra. The following does not make sense in algebra:
+// x = x + 5
+// In JavaScript, however, it makes perfect sense: it assigns the value of x + 5 to
+// x.
+// (It calculates the value of x + 5 and puts the result into x. The value of x is
+// incremented by 5.)
+// Note:The equal to operator is written like == in JavaScript.
+// JavaScript Arithmetic
+// As with algebra, you can do arithmetic with JavaScript variables, using
+// operators like = and +:
+// Example: let x = 5 + 2 + 3;
+// You can also add strings, but strings will be concatenated:
+// let x = "John" + " " + "Doe";
+// Note: If you put a number in quotes, the rest of the numbers will be
+// treated as strings, and concatenated.
+// Examples:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>JavaScript Variables</h1>
+// <p>The result of adding "5" + 2 + 3 is:</p>
+// <p id="demo"></p>
+// <script>
+// let x = "5" + 2 + 3;
+// document.getElementById("demo").innerHTML = x;
+// </script>
+// </body>
+// </html>
+// JavaScript Let
+// The let keyword was introduced in ES6 (2015)
+// Variables declared with let have Block Scope
+// Variables declared with let must be Declared before use
+// Variables declared with let cannot be Redeclared in the same scope
+// Block Scope
+// Before ES6 (2015), JavaScript did not have Block Scope.
+// JavaScript had Global Scope and Function Scope.
+// ES6 introduced the two new JavaScript keywords: let and const.
+// These two keywords provided Block Scope in JavaScript:
+// Example: Variables declared inside a { } block cannot be accessed from outside
+// the block:
+// Global Scope
+// Variables declared with the var always have Global Scope.
+// Variables declared with the var keyword can NOT have block scope:
+// Example: Variables declared with varinside a { } block can be accessed from
+// outside the block:
+// Cannot be Redeclared
+// Variables defined with let can not be redeclared.
+// You can not accidentally redeclare a variable declared with let.
+// With let you can not do this:
+// let x = "John Doe";
+// let x = 0;
+// Variables defined with var can be redeclared.
+// With var you can do this:
+// var x = "John Doe";
+// var x = 0;
+// Redeclaring Variables
+// Redeclaring a variable using the var keyword can impose problems.
+// Redeclaring a variable inside a block will also redeclare the variable outside the
+// block:
+// Example:
+// var x = 10;
+// // Here x is 10
+// {
+// var x = 2;
+// // Here x is 2
+// }
+// // Here x is 2
+// Redeclaring a variable using the let keyword can solve this problem.
+// Redeclaring a variable inside a block will not redeclare the variable outside the
+// block:
+// Example:
+// let x = 10; // Here x is 10
+// {
+// let x = 2; // Here x is 2
+// }
+// What is Good?
+// let and const have block scope.
+// let and const can not be redeclared.
+// let and const must be declared before use.
+// let and const does not bind to this.
+// let and const are not hoisted.
+// What is Not Good?
+// var does not have to be declared.
+// var is hoisted.
+// var binds to this.
+// JavaScript Const
+// The const keyword was introduced in ES6 (2015)
+// Variables defined with const cannot be Redeclared
+// Variables defined with const cannot be Reassigned
+// Variables defined with const have Block Scope
+// Cannot be Reassigned
+// A variable defined with the const keyword cannot be reassigned:
+// Example:
+// const PI = 3.141592653589793;
+// PI = 3.14; // This will give an error
+// PI = PI + 10; // This will also give an error
+// Must be Assigned
+// JavaScript const variables must be assigned a value when they are declared:
+// Correct:
+// const PI = 3.14159265359;
+// Incorrect:
+// const PI;
+// PI = 3.14159265359;
+// When to use JavaScript const?
+// Always declare a variable with const when you know that the value should not be
+// changed.
+// Use const when you declare:
+// ● A new Array
+// ● A new Object
+// ● A new Function
+// ● A new RegExp
+// Constant Objects and Arrays
+// The keyword const is a little misleading.
+// It does not define a constant value. It defines a constant reference to a value.
+// Because of this you can NOT:
+// ● Reassign a constant value
+// ● Reassign a constant array
+// ● Reassign a constant object
+// ● But you CAN:Change the elements of constant array
+// ● Change the properties of constant object
+// Constant Arrays
+// You can change the elements of a constant array:
+// Example:
+// // You can create a constant array:
+// const cars = ["Saab", "Volvo", "BMW"];
+// // You can change an element:
+// cars[0] = "Toyota";
+// // You can add an element:
+// cars.push("Audi");
+// But you can NOT reassign the array:
+// Example:
+// const cars = ["Saab", "Volvo", "BMW"];
+// cars = ["Toyota", "Volvo", "Audi"]; // ERROR
+// Constant Objects
+// You can change the properties of a constant object:
+// Example
+// // You can create a const object:
+// const car = {type:"Fiat", model:"500", color:"white"};
+// // You can change a property:
+// car.color = "red";
+// // You can add a property:
+// car.owner = "Johnson";
+// But you can NOT reassign the object:
+// Example
+// const car = {type:"Fiat", model:"500", color:"white"};
+// car = {type:"Volvo", model:"EX60", color:"red"} // ERROR
+// JavaScript Operators
+// Operators are for Mathematical and Logical Computations
+// The Assignment Operator = assigns values
+// The Addition Operator + adds values
+// The Multiplication Operator * multiplies values
+// The Comparison Operator > compares values
+// JavaScript Assignment
+// The Assignment Operator (=) assigns a value to a variable:
+// Assignment Examples
+// let x = 10;
+// // Assign the value 5 to x
+// let x = 5;
+// // Assign the value 2 to y
+// let y = 2;
+// // Assign the value x + y to z:
+// let z = x + y;
+// JavaScript Addition
+// The Addition Operator (+) adds numbers:
+// Adding
+// let x = 5;
+// let y = 2;
+// let z = x + y;
+// JavaScript Multiplication
+// The Multiplication Operator (*) multiplies numbers:
+// Multiplying
+// let x = 5;
+// let y = 2;
+// let z = x * y;
+// Types of JavaScript Operators
+// There are different types of JavaScript operators:
+// ● Arithmetic Operators
+// ● Assignment Operators
+// ● Comparison Operators
+// ● Logical Operators
+// ● And more ...
+// JavaScript Arithmetic Operators
+// Arithmetic Operators are used to perform arithmetic on numbers:
+// Arithmetic Operators Example
+// let a = 3;
+// let x = (100 + 50) * a;
+// Operator Description
+// + Addition
+// - Subtraction
+// * Multiplication
+// ** Exponentiation
+// / Division
+// % Modulus (Division Remainder)
+// ++ Increment
+// –- Decrement
+// Note Arithmetic operators are fully described in the JS Arithmetic
+// chapter
+// JavaScript String Addition
+// The + can also be used to add (concatenate) strings:
+// Example
+// let text1 = "John";
+// let text2 = "Doe";
+// let text3 = text1 + " " + text2;
+// The += assignment operator can also be used to add (concatenate) strings:
+// Note:
+// If you add a number and a string, the result will be a string!
+// JavaScript Assignment Operators
+// Assignment operators assign values to JavaScript variables.
+// The Addition Assignment Operator (+=) adds a value to a variable.
+// Assignment
+// let x = 10;
+// x += 5;
+// Operator Example Same As
+// = x = y x = y
+// += x += y x = x + y
+// -= x -= y x = x - y
+// *= x *= y x = x * y
+// /= x /= y x = x / y
+// %= x %= y x = x % y
+// **= x **= y x = x ** y
+// Note: Assignment operators are fully described in the JS Assignment
+// chapter.
+// JavaScript Comparison Operators
+// Comparison operators are used to compare two values.
+// Comparison operators always return true or false.
+// Example
+// let x = 5;
+// let result = x > 8;
+// Operator Description Example
+// == Equal to x == 5
+// === equal value and equal
+// type
+// x === 5
+// != Not equal x !== 5
+// !== Not equal x !== 5
+// > greater than x > 5
+// < less than x < 5
+// >= greater than x >= 5
+// <= less than or equal x <= 5
+// All the comparison operators above can also be used on strings:
+// Example:
+// let text1 = "A";
+// let text2 = "B";
+// let result = text1 < text2;
+// Note that strings are compared alphabetically.
+// JavaScript Logical Operators
+// Operator Description
+// && logical and
+// || logical or
+// ! logical not
+// JavaScript Conditionals
+// Conditional Statements
+// When you write code, you often want to perform different actions for
+// different conditions.
+// Conditional statements run different code depending on a true or false
+// condition.
+// Conditional statements include:
+// ● if
+// ● if...else
+// ● if...else if...else
+// ● switch
+// ● ternary (? :)
+// When to use Conditionals
+// ● Use if to specify a code block to be executed, if a specified condition is
+// true
+// ● Use else to specify a code block to be executed, if the same condition is
+// false
+// ● Use else if to specify a new condition to test, if the first condition is
+// false
+// ● Use switch to specify many alternative code blocks to be executed
+// ● Use (? :) (ternary) as a shorthand for if...else
+// The if Statement
+// Use if to specify a code block to be executed, if a specified condition is true.
+// Syntax:
+// if (condition) {
+// // code to execute if the condition is true
+// }
+// The else Statement
+// Use else to specify a code block to be executed, if the same condition is false.
+// Syntax:
+// if (condition) {
+// // code to execute if the condition is true
+// } else {
+// // code to execute if the condition is false
+// }
+// The else if Statement
+// Use else if to specify a new condition to test, if the first condition is false.
+// Syntax:
+// if (condition1) {
+// // code to execute if condition1 is true
+// } else if (condition2) {
+// // code to execute if the condition1 is false and condition2 is true
+// } else {
+// // code to execute if the condition1 is false and condition2 is false
+// }
+// The switch Statement
+// Use switch to specify many alternative code blocks to be executed.
+// Syntax:
+// switch(expression) {
+// case x:
+// // code block
+// break;
+// case y:
+// // code block
+// break;
+// default:
+// // code block
+// }
+// Ternary Operator (? :)
+// Use (? :) (ternary) as a shorthand for if...else.
+// Example: condition ? expression1 : expression2
+// JavaScript if
+// The JavaScript if Statement
+// Use the JavaScript if statement to execute a block of code when a condition is
+// true.
+// Syntax:
+// if (condition) {
+// // block of code to be executed if the condition is true
+// }
+// Note that if is in lowercase letters. Uppercase letters (If or IF) will
+// generate a JavaScript error.
+// Example:
+// Make a "Good day" greeting if the hour is less than 18:00:
+// if (hour < 18) {
+// greeting = "Good day";
+// }
+// The result of greeting will be:
+// Good day
+// Examples:
+// <!DOCTYPE html>
+// <html>
+// <body>
+// <h1>JavaScript if</h1>
+// <p id="demo"></p>
+// <script>
+// let age = 18;
+// let text = "You can Not drive!";
+// if (age >= 18) {
+// text = "You can drive!";
+// }
+// document.getElementById("demo").innerHTML = text;
+// </script>
+// </body>
+// </html>
+// Nested if
+// You can use an if statement inside another if statement:
+// Example:
+// let age = 16;
+// let country = "USA";
+// let text = "You can Not drive!";
+// if (country == "USA") {
+// if (age >= 16) {
+// text = "You can drive!";
+// }
+// }
+// Nested if statements can make your code more complex.
+// A better solution is to use the logical AND operator:
+// Example:
+// let age = 16;
+// let country = "USA";
+// let text = "You can Not drive!";
+// if (country == "USA" && age >= 16) {
+// text = "You can drive!";
+// }
+// JavaScript else
+// The else Statement
+// Use the else statement to specify a block of code to be executed if a condition
+// is false.
+// if (condition) {
+// // block of code to be executed if the condition is true
+// } else {
+// // block of code to be executed if the condition is false
+// }
+// Example:
+// If the hour is less than 18, create a "Good day" greeting, otherwise "Good
+// evening":
+// if (hour < 18) {
+// greeting = "Good day";
+// } else {
+// greeting = "Good evening";
+// }
+// The else if Statement
+// Use the else if statement to specify a new condition if the first is false.
+// Syntax:
+// if (condition1) {
+// // block of code to be executed if condition1 is true
+// } else if (condition2) {
+// // block of code to be executed if the condition1 is false and condition2 is true
+// } else {
+// // block of code to be executed if the condition1 is false and condition2 is false
+// }
+// Example:
+// If time is less than 10:00, create a "Good morning" greeting, if not, but time is
+// less than 20:00, create a "Good day" greeting, otherwise a "Good evening":
+// if (time < 10) {
+// greeting = "Good morning";
+// } else if (time < 20) {
+// greeting = "Good day";
+// } else {
+// greeting = "Good evening";
+// }
+// The Conditional (Ternary) Operator
+// Example:
+// If the value of age is < 18, set the value of text to "Minor", otherwise to
+// "Adult":
+// let text = (age < 18) ? "Minor" : "Adult";
+// Example:
+// let isMember = true;
+// let discount = isMember ? 0.2 : 0;
+// Example:
+// let isMember = false;
+// let discount = isMember ? 0.2 : 0;
+// Description
+// The conditional operator is a shorthand for writing conditional if...else
+// statements.
+// It is called a ternary operator because it takes three operands.
+// Syntax : (condition) ? expression1 : expression2
+// Parameters
+// Parameter Description
+// condition Required.
+// The condition to be tested.
+// An expression that evaluates to
+// true or false.
+// ? Required.
+// The operator separating the condition
+// from the expressions.
+// expression1 Required.
+// The value to return if the condition
+// is true.
+// : Required.
+// The operator separating the
+// expressions.
+// expression2 Required.
+// The value to return if the condition
+// is false.
+// Note The conditional (ternary) operator is the only JavaScript
+// operator that takes three operands.
+// JavaScript Switch Statement
+// Switch Control Flow
+// Based on a condition, switch selects one or more code blocks to be
+// executed.
+// switch executes the code blocks that matches an expression.
+// switch is often used as a more readable alternative to many if...else
+// if...else statements, especially when dealing with multiple possible values.
+// Syntax:
+// switch(expression) {
+//  case x:
+//  // code block
+//  break;
+//  case y:
+//  // code block
+//  break;
+//  default:
+//  // code block
+// }
+// Example :
+// const day = "Monday";
+// switch (day) {
+//  case "Monday":
+//  console.log("Start of the work week!");
+//  break;
+//  case "Friday":
+//  console.log("Almost weekend!");
+//  break;
+//  case "Saturday":
+//  case "Sunday":
+//  console.log("It's the weekend!");
+//  break;
+//  default:
+//  console.log("It's a regular weekday.");
+// }
+// JavaScript Booleans
+// The Boolean Data Type
+// In JavaScript, a Boolean is a primitive data type that can only have one of two
+// values:
+// true or false
+// The Boolean value of an expression is the basis for all JavaScript comparisons
+// and conditions.
+// Key Boolean Characteristics
+// ● true and false are boolean data types
+// ● true and false are the only possible boolean values
+// ● true and false must be written in lowercase
+// ● true and false must be written without quotes
+// Boolean Use Cases
+// Very often, in programming, you will need a data type that can represent one of
+// two values, like:
+// ● yes or no
+// ● on or off
+// ● true or false
+// Boolean values are fundamental for logical operations and control flow in
+// JavaScript programming.
+// Comparisons
+// All JavaScript comparison operators (like ==, !=, <, >) return true or false from
+// the comparison.
+// Given that x = 5, the table below explains comparison:
+// Description Example Returns
+// Not equal to (x == 8) false
+// unequal (x != 8) true
+// Greater than (x>8) false
+// Less than (x < 8) true
+// Example:
+// let x = 5;
+// (x == 8); // equals false
+// (x != 8); // equals true
+// Conditions
+// Booleans are extensively used in if statements to determine the code blocks to
+// execute based on the logic.
+// Example Result
+// if (day == "Monday") true or false
+// if (salary > 9000) true or false
+// if (age < 18) true or false
+// Example:
+// if (hour < 18) {
+// greeting = "Good day";
+// } else {
+// greeting = "Good evening";
+// }
+// Loops
+// Booleans are extensively used in loops to determine conditions for looping.
+// Description Example
+// For loop for (i = 0; i < 5; i++)
+// While loop while (i < 10)
+// For in loop for (x in person)
+// For of loop for (x of cars)
+// Example:
+// while (i < 10) {
+// text += i;
+// i++;
+// }
+// The Boolean() Function
+// You can use the Boolean() function to find out if an expression (or a variable) is
+// true:
+// Example: Boolean(10 > 9)
+// Or even easier: (10 > 9)
+// JavaScript Logical Operator
+// Logical Operators
+// Logical operators are used to combine boolean expressions.
+// Logical operators can be used to modify the results of comparisons.
+// Typically, you will use a comparison operator to check a condition, and a logical
+// operator to combine conditions into more complex logic.
+// JavaScript Logical Operators
+// Logical operators are used to determine the logic between variables or values.
+// Given that x = 6 and y = 3, the table below explains the logical operators:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // // type comversion : is changing the data types manually normaly named impliciting
 // console.log(Number("2px"));
 // console.log(Number("2.5"));
